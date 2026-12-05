@@ -1,6 +1,8 @@
 # Tierton
 
-Eine Spieleapp, mit der man Tiergeräusche kennenlernen und raten kann. Für iPhone und iPad, für Kinder und Erwachsene.
+**▶ Jetzt spielen: https://wilsker-wiesen.github.io/Tierton/**
+
+Eine Spiele-App, mit der man Tiergeräusche kennenlernen und raten kann – direkt im Browser auf Handy, Tablet oder Computer, für Kinder und Erwachsene. Auf dem iPhone: in Safari öffnen, Teilen → „Zum Home-Bildschirm“.
 
 ## Spielmodi
 
