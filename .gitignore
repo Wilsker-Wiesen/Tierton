@@ -14,3 +14,5 @@ tools/missing_sound_candidates.json
 tools/sound_qa*.txt
 tools/photo-choice-2/img/
 tools/photo-choice-2/choices.json
+tools/deep_sound_results.json
+tools/openverse_results.json

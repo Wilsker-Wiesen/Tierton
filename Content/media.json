@@ -9,7 +9,14 @@
       "edited": "freigestellt"
     },
     "iucn": "LC",
-    "wikidata": "Q187958"
+    "wikidata": "Q187958",
+    "sound": {
+      "title": "File:Manchots adelie.ogv",
+      "artist": "This illustration is part of Matthieu Weber's travels. If you see a media on his website that you're eager to see on Wikimedia Commons, send an e-mail to the author, he will upload it if possible.",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File%3AManchots_adelie.ogv"
+    }
   },
   "albatros": {
     "image": {
@@ -178,7 +185,14 @@
       "edited": "freigestellt"
     },
     "iucn": "DD",
-    "wikidata": "Q30034"
+    "wikidata": "Q30034",
+    "sound": {
+      "title": "File:263673 ylearkisto mehilainen-tarhamehilainen-parvi-bees-honeybees-a-swarm-of-bees-buzzing-among-the-flowers-apis-mellifera.wav",
+      "artist": "YleArkisto",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3A263673_ylearkisto_mehilainen-tarhamehilainen-parvi-bees-honeybees-a-swarm-of-bees-buzzing-among-the-flowers-apis-mellifera.wav"
+    }
   },
   "braunbaer": {
     "image": {
@@ -247,7 +261,14 @@
       "edited": "freigestellt"
     },
     "iucn": "LC",
-    "wikidata": "Q174199"
+    "wikidata": "Q174199",
+    "sound": {
+      "title": "Bottlenose dolphin (Tursiops truncatus) – multisound",
+      "artist": "NOAA Northeast Fisheries Science Center, Passive Acoustics Group",
+      "license": "Public domain (US government work)",
+      "licenseUrl": "https://www.usa.gov/government-works",
+      "page": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals"
+    }
   },
   "dingo": {
     "image": {
@@ -259,7 +280,14 @@
       "edited": "freigestellt"
     },
     "iucn": null,
-    "wikidata": "Q38584"
+    "wikidata": "Q38584",
+    "sound": {
+      "title": "File:New Guinea Singing Dogs vocalizations.wav",
+      "artist": "IllaZilla",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3ANew_Guinea_Singing_Dogs_vocalizations.wav"
+    }
   },
   "eichelhaeher": {
     "image": {
@@ -602,7 +630,14 @@
       "edited": "freigestellt"
     },
     "iucn": null,
-    "wikidata": "Q727567"
+    "wikidata": "Q727567",
+    "sound": {
+      "title": "File:Gryllus campestris -- Feldgrille.webm",
+      "artist": "Wolfgang Forstmeier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3AGryllus_campestris_--_Feldgrille.webm"
+    }
   },
   "hund": {
     "image": {
@@ -695,7 +730,14 @@
       "edited": "freigestellt"
     },
     "iucn": "NT",
-    "wikidata": "Q161829"
+    "wikidata": "Q161829",
+    "sound": {
+      "title": "File:Manchotiere hiver.ogv",
+      "artist": "This illustration is part of Matthieu Weber's travels. If you see a media on his website that you're eager to see on Wikimedia Commons, send an e-mail to the author, he will upload it if possible.",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File%3AManchotiere_hiver.ogv"
+    }
   },
   "kakadu": {
     "image": {
@@ -1199,11 +1241,11 @@
     "iucn": null,
     "wikidata": "Q726",
     "sound": {
-      "title": "File:Mares-Prefer-the-Voices-of-Highly-Fertile-Stallions-pone.0118468.s001.oga",
+      "title": "File:Mares-Prefer-the-Voices-of-Highly-Fertile-Stallions-pone.0118468.s003.oga",
       "artist": "Lemasson A, Remeuf K, Trabalon M, Cuir F, Hausberger M",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "page": "https://commons.wikimedia.org/wiki/File%3AMares-Prefer-the-Voices-of-Highly-Fertile-Stallions-pone.0118468.s001.oga"
+      "page": "https://commons.wikimedia.org/wiki/File%3AMares-Prefer-the-Voices-of-Highly-Fertile-Stallions-pone.0118468.s003.oga"
     }
   },
   "pirol": {
@@ -1266,7 +1308,14 @@
       "edited": "freigestellt"
     },
     "iucn": "LC",
-    "wikidata": "Q122069"
+    "wikidata": "Q122069",
+    "sound": {
+      "title": "File:Male roe deer growl.ogg",
+      "artist": "1bumer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3AMale_roe_deer_growl.ogg"
+    }
   },
   "rentier": {
     "image": {
@@ -1278,7 +1327,14 @@
       "edited": "freigestellt"
     },
     "iucn": null,
-    "wikidata": null
+    "wikidata": null,
+    "sound": {
+      "title": "File:Reindeer (Rangifer tarandus) in Avon Valley.webm",
+      "artist": "The Nature Box",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3AReindeer_%28Rangifer_tarandus%29_in_Avon_Valley.webm"
+    }
   },
   "rotaugenfrosch": {
     "image": {
@@ -1461,11 +1517,11 @@
     "iucn": "LC",
     "wikidata": "Q26913",
     "sound": {
-      "title": "File:Artis, keffen van een zeehond - SoundCloud - Beeld en Geluid.ogg",
-      "artist": "Beeld en Geluid",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "page": "https://commons.wikimedia.org/wiki/File%3AArtis%2C_keffen_van_een_zeehond_-_SoundCloud_-_Beeld_en_Geluid.ogg"
+      "title": "Harbor seal (Phoca vitulina) – roar",
+      "artist": "NOAA Northeast Fisheries Science Center, Passive Acoustics Group",
+      "license": "Public domain (US government work)",
+      "licenseUrl": "https://www.usa.gov/government-works",
+      "page": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals"
     }
   },
   "seeloewe": {
@@ -1480,11 +1536,11 @@
     "iucn": "LC",
     "wikidata": "Q379732",
     "sound": {
-      "title": "File:California sea lions (Zalophus californianus) in Columbia River.webm",
-      "artist": "yaquina",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "page": "https://commons.wikimedia.org/wiki/File%3ACalifornia_sea_lions_%28Zalophus_californianus%29_in_Columbia_River.webm"
+      "title": "File:2024-06-01 LJUBLJANA ZOO LJUBLJANA - Zalophus californianus.webm",
+      "artist": "NaIzletuSi ™",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3A2024-06-01_LJUBLJANA_ZOO_LJUBLJANA_-_Zalophus_californianus.webm"
     }
   },
   "spatz": {
@@ -1751,11 +1807,12 @@
     "iucn": "NT",
     "wikidata": "Q245305",
     "sound": {
-      "title": "File:Plains Zebra (Equus quagga burchellii) coming to drink ....webm",
-      "artist": "Bernard DUPONT",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "page": "https://commons.wikimedia.org/wiki/File%3APlains_Zebra_%28Equus_quagga_burchellii%29_coming_to_drink_....webm"
+      "title": "File:Grévys zebra (Sound Effects).ogg",
+      "artist": "DiegoC472",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3AGr%C3%A9vys_zebra_%28Sound_Effects%29.ogg",
+      "edited": "Ausschnitt 0–5,5 s, Rauschen reduziert, Lautstärke angepasst"
     }
   },
   "zuegelpinguin": {
