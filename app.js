@@ -449,6 +449,7 @@ function credits() {
   const line = (kind, m) => m ? `<div class="credit">${kind}${m.edited ? ` (${esc(m.edited)})` : ""}: ${esc(m.artist || "unbekannt")}, ${esc(m.license || "")} – <a href="${esc(m.page)}" target="_blank" rel="noopener">Quelle</a></div>` : "";
   $app.innerHTML = `<div class="wrap">${bar("Nachweise")}<div class="credits-list">
     <p class="panel">Alle Fotos und Tonaufnahmen stammen von Wikimedia Commons und stehen unter freien Lizenzen (gemeinfrei, CC0, CC BY oder CC BY-SA). Die Tiere wurden aus den Fotos freigestellt und verkleinert, Tonaufnahmen gekürzt und in der Lautstärke angeglichen. Gefährdungsstatus: IUCN Rote Liste über Wikidata (CC0).</p>
+    <p class="panel">Tierton zählt anonym, wie oft die App gestartet wird – ohne Cookies, ohne IP-Adresse, ohne Gerätekennung.</p>
     ${DATA.categories.map(c => `<h3>${esc(c.name)}</h3>${DATA.animals.filter(a => a.category === c.id).map(a => `<div class="panel"><b>${esc(a.name)}</b>${line("Foto", a.credits.image)}${line("Ton", a.credits.sound)}</div>`).join("")}`).join("")}
   </div></div>`;
 }
